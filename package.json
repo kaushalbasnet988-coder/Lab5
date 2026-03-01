@@ -1,0 +1,16 @@
+{
+  "name": "mypets",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:bootstrap": "sass scss/bootstrap.scss css/bootstrap.css --no-source-map",
+    "build:style": "sass scss/style.scss css/style.css --style=expanded",
+    "watch": "sass --watch scss/style.scss:css/style.css"
+  },
+  "devDependencies": {
+    "sass": "^1.0.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.0"
+  }
+}

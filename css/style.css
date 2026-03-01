@@ -1,0 +1,10 @@
+body {
+  min-height: 100vh;
+}
+
+.card img {
+  object-fit: cover;
+  height: 200px;
+}
+
+/*# sourceMappingURL=style.css.map */

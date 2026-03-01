@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 6 - MyPets</title>
+
+  <!-- Bootstrap FIRST -->
+  <link rel="stylesheet" href="css/bootstrap.css" />
+
+  <!-- Your styles AFTER Bootstrap -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="container py-4">
+
+    <!-- Header row -->
+    <div class="d-flex justify-content-between align-items-start mb-4">
+      <div>
+        <h1 class="mb-1">MyPets</h1>
+        <p class="text-body-secondary mb-0">Bootstrap + Sass + Dark/Light Toggle</p>
+      </div>
+
+      <div class="text-end">
+        <button id="themeToggle" class="btn btn-outline-primary">
+          Dark Mode
+        </button>
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4">
+      <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/cat.jpg" class="card-img-top" alt="Cat">
+          <div class="card-body">
+            <h5 class="card-title">Cat</h5>
+            <p class="card-text">Friendly, curious, and loves naps.</p>
+            <a class="btn btn-primary" href="#">View</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/puppies.jpg" class="card-img-top" alt="Puppies">
+          <div class="card-body">
+            <h5 class="card-title">Puppies</h5>
+            <p class="card-text">Energetic, playful, and super loyal.</p>
+            <a class="btn btn-primary" href="#">View</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/penguins.jpg" class="card-img-top" alt="Penguins">
+          <div class="card-body">
+            <h5 class="card-title">Penguins</h5>
+            <p class="card-text">Cute waddle, strong swimmers.</p>
+            <a class="btn btn-primary" href="#">View</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr class="my-4">
+
+    <p class="text-center text-body-secondary mb-0">
+      © 2026 MyPets
+    </p>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/darkmodetoggle.js"></script>
+</body>
+</html>
